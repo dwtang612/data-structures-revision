@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[oc]
+.venv/
+.python-version
+
+# Tools
+.pytest_cache/
+.ruff_cache/
+
+# macOS
+.DS_Store

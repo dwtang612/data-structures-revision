@@ -1,0 +1,22 @@
+[project]
+name = "data-structures-from-scratch"
+version = "0.1.0"
+description = "Core data structures, algorithms and practice problems, built from scratch in Python"
+readme = "README.md"
+authors = [
+    { name = "Dennis Tang", email = "dwtang612@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
