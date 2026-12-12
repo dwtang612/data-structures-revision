@@ -1,5 +1,5 @@
 [project]
-name = "data-structures-from-scratch"
+name = "data-structures-revision"
 version = "0.1.0"
 description = "Core data structures, algorithms and practice problems, built from scratch in Python"
 readme = "README.md"

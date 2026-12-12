@@ -1,4 +1,4 @@
-# Data Structures from Scratch
+# Data Structures Revision
 
 Core data structures and algorithms built by hand in Python, then used to solve
 interview-style problems. Every piece has tests, so the tests tell me when I've
