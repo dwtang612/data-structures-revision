@@ -10,7 +10,7 @@ Part of Phase 0 of my ML and robotics fundamentals roadmap.
 
 ```bash
 uv sync                  # creates .venv and installs pytest
-uv run pytest -q         # should show "178 failed": that's the starting point
+uv run pytest -q         # should show "198 failed": that's the starting point
 uvx ruff --version       # caches ruff so it works offline later
 ```
 
@@ -64,6 +64,7 @@ Grouped by pattern. Do each group after the structure it uses.
 - [ ] `intervals.py`: merge_intervals
 - [ ] `graphs.py`: num_islands, can_finish
 - [ ] `dynamic_programming.py`: climbing_stairs, coin_change
+- [ ] `algorithms_course.py`: LIS, LCS, 0/1 knapsack, quickselect, Dijkstra, Kruskal (graduate algorithms classics)
 
 ## Rules
 
@@ -78,6 +79,7 @@ Grouped by pattern. Do each group after the structure it uses.
 - `docs/big-o.md`: time and space complexity in plain English
 - `docs/python-tools.md`: help(), pydoc, the debugger, timeit, pytest flags
 - `docs/hints.md`: hints for every exercise, smallest first
+- `notes/`: plain-English notes on the Python behind my recent work: language features, NumPy, the MNIST project, tooling, and algorithms-course pseudocode in Python
 
 ## Progress
 

@@ -138,3 +138,34 @@ already do that.
 ### coin_change
 1. `best[x]` = fewest coins to make x. `best[0] = 0`. Fill the rest with `float("inf")`.
 2. For each amount x and each coin c <= x: `best[x] = min(best[x], best[x - c] + 1)`.
+
+---
+
+## Algorithms course classics
+
+### longest_increasing_subsequence
+1. `L[i]` = length of the longest increasing subsequence that ends exactly at index i. Every `L[i]` starts at 1.
+2. For each i, look at every earlier j with `nums[j] < nums[i]`: you can extend that one. The answer is the largest `L[i]` anywhere, not `L[n-1]`.
+3. O(n log n) stretch: keep `tails[k]` = smallest possible last value of an increasing subsequence of length k+1. For each number, `lower_bound` tells you which entry to replace.
+
+### longest_common_subsequence
+1. Table of size `(len(a) + 1) x (len(b) + 1)`. Row 0 and column 0 are all 0 (an empty string has nothing in common).
+2. If `a[i-1] == b[j-1]`, extend the diagonal: `L[i-1][j-1] + 1`. Otherwise take the better of dropping one character: `max(L[i-1][j], L[i][j-1])`.
+3. Note the `- 1`: table index i means "the first i characters", which ends at string index i - 1.
+
+### knapsack_01
+1. `K[i][c]` = best value using only the first i items with capacity c. For item i, either skip it or take it (if it fits).
+2. One-row version: loop capacity **downwards** from `capacity` to the item's weight. Looping upwards would let you take the same item twice, which is coin_change's rule.
+
+### quickselect
+1. Split around a pivot into less, equal and greater lists. Compare k with `len(less)` and `len(less) + len(equal)` to see which part holds the answer.
+2. When you go into `greater`, k shrinks by everything you skipped.
+
+### dijkstra
+1. Start with `dist = {start: 0}` and a heap with `(0, start)`.
+2. Pop the smallest. If you've already finished that vertex, skip it (that's the lazy deletion). Otherwise, try to improve each neighbor's distance and push the improved ones.
+
+### kruskal_mst_weight
+1. `parent = list(range(n))`. `find(x)` follows parents up to the root. Two vertices are already connected if they have the same root.
+2. Path compression: while walking up, point nodes closer to the root (`parent[x] = parent[parent[x]]`).
+3. Count the edges you take. A spanning tree on n vertices has exactly n - 1 edges; fewer means the graph wasn't connected.
