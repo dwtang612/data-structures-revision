@@ -26,7 +26,7 @@ For each item below:
 2. Run its tests and watch them fail:
    `uv run --offline pytest tests/test_stack.py`
 3. Write code until they pass. Run the tests after every small change.
-4. Stuck for 20 minutes? Read **one** hint in `docs/hints.md`.
+4. Stuck for 20 minutes? Read **one** hint in [`docs/hints.md`](docs/hints.md).
 5. When it passes, commit:
    `git add -A && git commit -m "Implement stack"`
    Commits work offline. Push when you're back online.
@@ -39,47 +39,47 @@ the build is fresh. The order goes roughly from easy to hard. Tick boxes as you 
 
 ### 1. Arrays and binary search
 
-- [ ] `structures/dynamic_array.py`: how Python's list works, and amortized O(1)
-- [ ] `algorithms/searching.py`: binary search without off-by-one bugs
-- [ ] `problems/binary_search.py`: search_rotated, int_sqrt
+- [ ] [`structures/dynamic_array.py`](structures/dynamic_array.py) ([tests](tests/test_dynamic_array.py)): how Python's list works, and amortized O(1)
+- [ ] [`algorithms/searching.py`](algorithms/searching.py) ([tests](tests/test_searching.py)): binary search without off-by-one bugs
+- [ ] [`problems/binary_search.py`](problems/binary_search.py) ([tests](tests/test_problems_binary_search.py)): search_rotated, int_sqrt
 
 ### 2. Linked lists
 
-- [ ] `structures/linked_list.py`: pointers, and the edge cases that break them
-- [ ] `problems/linked_lists.py`: has_cycle, middle_node, merge_sorted
+- [ ] [`structures/linked_list.py`](structures/linked_list.py) ([tests](tests/test_linked_list.py)): pointers, and the edge cases that break them
+- [ ] [`problems/linked_lists.py`](problems/linked_lists.py) ([tests](tests/test_problems_linked_lists.py)): has_cycle, middle_node, merge_sorted
 
 ### 3. Stacks and queues
 
-- [ ] `structures/stack.py`: LIFO, plus bracket matching
-- [ ] `problems/stacks.py`: daily_temperatures, eval_rpn
-- [ ] `structures/queue.py`: FIFO in O(1), without `list.pop(0)`
+- [ ] [`structures/stack.py`](structures/stack.py) ([tests](tests/test_stack.py)): LIFO, plus bracket matching
+- [ ] [`problems/stacks.py`](problems/stacks.py) ([tests](tests/test_problems_stacks.py)): daily_temperatures, eval_rpn
+- [ ] [`structures/queue.py`](structures/queue.py) ([tests](tests/test_queue.py)): FIFO in O(1), without `list.pop(0)`
 
 ### 4. Hashing
 
-- [ ] `structures/hash_map.py`: how a dict gets O(1) lookups
-- [ ] `problems/hashing.py`: two_sum, contains_duplicate, group_anagrams
-- [ ] `problems/pointers_and_windows.py`: is_palindrome, pair_sum_sorted, longest_unique_substring
+- [ ] [`structures/hash_map.py`](structures/hash_map.py) ([tests](tests/test_hash_map.py)): how a dict gets O(1) lookups
+- [ ] [`problems/hashing.py`](problems/hashing.py) ([tests](tests/test_problems_hashing.py)): two_sum, contains_duplicate, group_anagrams
+- [ ] [`problems/pointers_and_windows.py`](problems/pointers_and_windows.py) ([tests](tests/test_problems_pointers_and_windows.py)): is_palindrome, pair_sum_sorted, longest_unique_substring
 
 ### 5. Sorting
 
-- [ ] `algorithms/sorting.py`: insertion, merge and quick sort, then timed against each other
-- [ ] `problems/intervals.py`: merge_intervals
+- [ ] [`algorithms/sorting.py`](algorithms/sorting.py) ([tests](tests/test_sorting.py)): insertion, merge and quick sort, then timed against each other
+- [ ] [`problems/intervals.py`](problems/intervals.py) ([tests](tests/test_problems_intervals.py)): merge_intervals
 
 ### 6. Trees and heaps
 
-- [ ] `structures/binary_search_tree.py`: O(log n) when balanced, O(n) when not
-- [ ] `structures/min_heap.py`: a tree stored in a flat list
-- [ ] `problems/heaps.py`: kth_largest, top_k_frequent
+- [ ] [`structures/binary_search_tree.py`](structures/binary_search_tree.py) ([tests](tests/test_binary_search_tree.py)): O(log n) when balanced, O(n) when not
+- [ ] [`structures/min_heap.py`](structures/min_heap.py) ([tests](tests/test_min_heap.py)): a tree stored in a flat list
+- [ ] [`problems/heaps.py`](problems/heaps.py) ([tests](tests/test_problems_heaps.py)): kth_largest, top_k_frequent
 
 ### 7. Graphs
 
-- [ ] `structures/graph.py`: BFS, DFS and shortest paths
-- [ ] `problems/graphs.py`: num_islands, can_finish
+- [ ] [`structures/graph.py`](structures/graph.py) ([tests](tests/test_graph.py)): BFS, DFS and shortest paths
+- [ ] [`problems/graphs.py`](problems/graphs.py) ([tests](tests/test_problems_graphs.py)): num_islands, can_finish
 
 ### 8. Dynamic programming and the algorithms course
 
-- [ ] `problems/dynamic_programming.py`: climbing_stairs, coin_change
-- [ ] `problems/algorithms_course.py`: LIS, LCS, 0/1 knapsack, quickselect, Dijkstra, Kruskal (graduate algorithms classics)
+- [ ] [`problems/dynamic_programming.py`](problems/dynamic_programming.py) ([tests](tests/test_problems_dynamic_programming.py)): climbing_stairs, coin_change
+- [ ] [`problems/algorithms_course.py`](problems/algorithms_course.py) ([tests](tests/test_problems_algorithms_course.py)): LIS, LCS, 0/1 knapsack, quickselect, Dijkstra, Kruskal (graduate algorithms classics)
 
 **Interview coming up soon?** Flip the balance and spend more time in
 `problems/`, since that's what interviews test.
@@ -94,10 +94,10 @@ the build is fresh. The order goes roughly from easy to hard. Tick boxes as you 
 
 ## Guides
 
-- `docs/big-o.md`: time and space complexity in plain English
-- `docs/python-tools.md`: help(), pydoc, the debugger, timeit, pytest flags
-- `docs/hints.md`: hints for every exercise, smallest first
-- `notes/`: plain-English notes on the Python behind my recent work: language features, NumPy, the MNIST project, tooling, and algorithms-course pseudocode in Python
+- [`docs/big-o.md`](docs/big-o.md): time and space complexity in plain English
+- [`docs/python-tools.md`](docs/python-tools.md): help(), pydoc, the debugger, timeit, pytest flags
+- [`docs/hints.md`](docs/hints.md): hints for every exercise, smallest first
+- [`notes/`](notes/README.md): plain-English notes on the Python behind my recent work: language features, NumPy, the MNIST project, tooling, and algorithms-course pseudocode in Python
 
 ## Progress
 
