@@ -17,6 +17,24 @@ uvx ruff --version       # caches ruff so it works offline later
 Optional but useful: download the Python docs as HTML from docs.python.org
 ("Download" in the sidebar). See `docs/python-tools.md`.
 
+## Browse it in your browser
+
+```bash
+uv run python runner.py
+```
+
+Opens a local site (no internet needed) with:
+
+- a **dashboard** of your progress through the stages, with a "Run all tests" button
+- a page per exercise: the code, a **Run tests** button with each test's result,
+  hints you open one at a time, and the explanation, which **unlocks when your
+  tests pass**
+- every guide and note, rendered as a readable page
+- an **Open in VS Code** button to jump straight to the file
+
+Write code in your editor as usual, save, then click Run tests. Press Ctrl+C in
+the terminal to stop the runner.
+
 ## How to work through it
 
 For each item below:
