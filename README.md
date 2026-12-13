@@ -27,7 +27,10 @@ For each item below:
    `uv run --offline pytest tests/test_stack.py`
 3. Write code until they pass. Run the tests after every small change.
 4. Stuck for 20 minutes? Read **one** hint in [`docs/hints.md`](docs/hints.md).
-5. When it passes, commit:
+5. When it passes, read its section in [`docs/explanations.md`](docs/explanations.md)
+   (the why behind it: correctness, running time, common mistakes), then try
+   explaining your solution out loud as if in an interview.
+6. Commit:
    `git add -A && git commit -m "Implement stack"`
    Commits work offline. Push when you're back online.
 
@@ -97,6 +100,7 @@ the build is fresh. The order goes roughly from easy to hard. Tick boxes as you 
 - [`docs/big-o.md`](docs/big-o.md): time and space complexity in plain English
 - [`docs/python-tools.md`](docs/python-tools.md): help(), pydoc, the debugger, timeit, pytest flags
 - [`docs/hints.md`](docs/hints.md): hints for every exercise, smallest first
+- [`docs/explanations.md`](docs/explanations.md): why each solution works. **Only read a section after its tests pass**
 - [`notes/`](notes/README.md): plain-English notes on the Python behind my recent work: language features, NumPy, the MNIST project, tooling, and algorithms-course pseudocode in Python
 
 ## Progress
