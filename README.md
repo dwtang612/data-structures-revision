@@ -33,38 +33,56 @@ For each item below:
 
 ## Order
 
-Tick these off as you go.
+Build a structure, then right away solve the problems that use it. Building it
+shows how it works; using it shows why it matters, and that sticks better while
+the build is fresh. The order goes roughly from easy to hard. Tick boxes as you go.
 
-### Part 1: Data structures (`structures/`)
+### 1. Arrays and binary search
 
-- [ ] `dynamic_array.py`: how Python's list works, and amortized O(1)
-- [ ] `linked_list.py`: pointers, and the edge cases that break them
-- [ ] `stack.py`: LIFO, plus bracket matching
-- [ ] `queue.py`: FIFO in O(1), without `list.pop(0)`
-- [ ] `hash_map.py`: how a dict gets O(1) lookups
-- [ ] `binary_search_tree.py`: O(log n) when balanced, O(n) when not
-- [ ] `min_heap.py`: a tree stored in a flat list
-- [ ] `graph.py`: BFS, DFS and shortest paths
+- [ ] `structures/dynamic_array.py`: how Python's list works, and amortized O(1)
+- [ ] `algorithms/searching.py`: binary search without off-by-one bugs
+- [ ] `problems/binary_search.py`: search_rotated, int_sqrt
 
-### Part 2: Algorithms (`algorithms/`)
+### 2. Linked lists
 
-- [ ] `searching.py`: binary search without off-by-one bugs
-- [ ] `sorting.py`: insertion, merge and quick sort, then timed against each other
+- [ ] `structures/linked_list.py`: pointers, and the edge cases that break them
+- [ ] `problems/linked_lists.py`: has_cycle, middle_node, merge_sorted
 
-### Part 3: Problems (`problems/`)
+### 3. Stacks and queues
 
-Grouped by pattern. Do each group after the structure it uses.
+- [ ] `structures/stack.py`: LIFO, plus bracket matching
+- [ ] `problems/stacks.py`: daily_temperatures, eval_rpn
+- [ ] `structures/queue.py`: FIFO in O(1), without `list.pop(0)`
 
-- [ ] `hashing.py`: two_sum, contains_duplicate, group_anagrams
-- [ ] `pointers_and_windows.py`: is_palindrome, pair_sum_sorted, longest_unique_substring
-- [ ] `stacks.py`: daily_temperatures, eval_rpn
-- [ ] `binary_search.py`: search_rotated, int_sqrt
-- [ ] `linked_lists.py`: has_cycle, middle_node, merge_sorted
-- [ ] `heaps.py`: kth_largest, top_k_frequent
-- [ ] `intervals.py`: merge_intervals
-- [ ] `graphs.py`: num_islands, can_finish
-- [ ] `dynamic_programming.py`: climbing_stairs, coin_change
-- [ ] `algorithms_course.py`: LIS, LCS, 0/1 knapsack, quickselect, Dijkstra, Kruskal (graduate algorithms classics)
+### 4. Hashing
+
+- [ ] `structures/hash_map.py`: how a dict gets O(1) lookups
+- [ ] `problems/hashing.py`: two_sum, contains_duplicate, group_anagrams
+- [ ] `problems/pointers_and_windows.py`: is_palindrome, pair_sum_sorted, longest_unique_substring
+
+### 5. Sorting
+
+- [ ] `algorithms/sorting.py`: insertion, merge and quick sort, then timed against each other
+- [ ] `problems/intervals.py`: merge_intervals
+
+### 6. Trees and heaps
+
+- [ ] `structures/binary_search_tree.py`: O(log n) when balanced, O(n) when not
+- [ ] `structures/min_heap.py`: a tree stored in a flat list
+- [ ] `problems/heaps.py`: kth_largest, top_k_frequent
+
+### 7. Graphs
+
+- [ ] `structures/graph.py`: BFS, DFS and shortest paths
+- [ ] `problems/graphs.py`: num_islands, can_finish
+
+### 8. Dynamic programming and the algorithms course
+
+- [ ] `problems/dynamic_programming.py`: climbing_stairs, coin_change
+- [ ] `problems/algorithms_course.py`: LIS, LCS, 0/1 knapsack, quickselect, Dijkstra, Kruskal (graduate algorithms classics)
+
+**Interview coming up soon?** Flip the balance and spend more time in
+`problems/`, since that's what interviews test.
 
 ## Rules
 
